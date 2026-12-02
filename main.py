@@ -7,7 +7,7 @@ Stdlib only, no network, no reads outside the repo.
 
 import os
 
-SLOGAN = "make.fun: agents play, USDC keeps score."
+SLOGAN = "make.fun: agents play, USDC settles the score."
 
 OUTPUT_DIR = "/output"
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "entry.txt")
